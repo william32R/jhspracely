@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>全部商品 - JHSPRACELY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="products">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">JHSPRACELY<span>.</span></a>
+      <nav class="nav">
+        <a href="index.html">首页</a>
+        <a href="products.html">全部商品</a>
+        <a href="index.html#about">关于我们</a>
+        <a href="cart.html" class="cart-link">购物车 <span class="cart-badge" id="cartCount">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <h1 class="page-title">全部商品</h1>
+    <div class="chip-row" id="catChips"></div>
+    <div class="list-toolbar">
+      <span class="count" id="resultCount"></span>
+      <select class="select" id="sortSel">
+        <option value="default">默认排序</option>
+        <option value="sales">销量优先</option>
+        <option value="rating">好评优先</option>
+        <option value="price-asc">价格从低到高</option>
+        <option value="price-desc">价格从高到低</option>
+      </select>
+    </div>
+    <div class="grid" id="productsGrid" style="padding-bottom:48px"></div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo">JHSPRACELY</div>
+        <p>品质生活，从这里开始。精选收纳好物，让家更整洁有序。</p>
+      </div>
+      <div class="footer-col">
+        <h4>购物指南</h4>
+        <a href="products.html">全部商品</a>
+        <a href="cart.html">购物车</a>
+        <a href="checkout.html">结算</a>
+      </div>
+      <div class="footer-col">
+        <h4>联系我们</h4>
+        <a href="mailto:hello@jhspracely.com">hello@jhspracely.com</a>
+        <a href="#">服务时间 9:00-18:00</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 JHSPRACELY · 品质生活，从这里开始</div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
